@@ -1,0 +1,614 @@
+/* =====================================================
+   AquaQueue Dashboard
+   dashboard.css - Part 1
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(160deg,#020617,#03152f,#062b56,#083b73);
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#03152f;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#22d3ee;
+    border-radius:20px;
+}
+
+/* Container */
+
+.container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:35px 60px;
+
+}
+
+/* ================= Header ================= */
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    width:100%;
+
+    margin-bottom:60px;
+
+}
+
+.logo{
+
+    font-size:44px;
+
+    font-weight:700;
+
+    color:#dff8ff;
+    letter-spacing:.5px;
+
+}
+
+.header-buttons{
+    display:flex;
+    gap:18px;
+}
+
+/* Buttons */
+
+.logout-btn,
+.delete-btn{
+
+    border:none;
+    outline:none;
+    cursor:pointer;
+
+    padding:18px 28px;
+
+    border-radius:18px;
+
+    font-size:18px;
+    font-weight:600;
+
+    transition:.35s;
+}
+
+.logout-btn{
+
+    background:linear-gradient(
+    90deg,
+    #22d3ee,
+    #14d4c8);
+
+    color:#02263c;
+
+    box-shadow:
+    0 8px 18px
+    rgba(34,211,238,.30);
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.delete-btn{
+
+    background:#ef4444;
+    color:white;
+
+}
+
+.delete-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#dc2626;
+
+}
+
+/* ================= Welcome Card ================= */
+
+.welcome-card{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:0 auto;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(16px);
+
+    border-radius:24px;
+
+    padding:45px;
+
+}
+
+.welcome-title{
+
+    color:#8fdfff;
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+}
+
+#typingText{
+
+    font-size:52px;
+
+    line-height:70px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    min-height:95px;
+
+}
+
+/* Blinking Cursor */
+
+.cursor{
+
+    display:inline-block;
+
+    width:3px;
+
+    height:34px;
+
+    background:#22d3ee;
+
+    margin-left:5px;
+
+    animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+/* ================= Button Section ================= */
+
+.button-section{
+
+    margin:60px auto;
+
+    max-width:900px;
+
+}
+
+/* ================= Refill Button ================= */
+
+.refill-btn{
+
+    width:100%;
+
+    height:95px;
+
+    border:none;
+
+    border-radius:60px;
+
+    cursor:pointer;
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#02263c;
+
+    background:
+    linear-gradient(
+    90deg,
+    #22d3ee,
+    #14d4c8);
+
+    box-shadow:
+    0 12px 28px rgba(34,211,238,.35);
+
+    transition:.35s;
+
+}
+
+.refill-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 18px 35px rgba(34,211,238,.45);
+
+}
+
+.refill-btn:active{
+
+    transform:scale(.97);
+
+}
+
+/* ================= History ================= */
+
+.history-section{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:0 auto;
+
+}
+
+.history-section h2{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    color:#dff8ff;
+
+    margin-bottom:18px;
+
+}
+
+#historyContainer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+/* ================= History Card ================= */
+
+.history-card{
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:18px;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 24px rgba(0,0,0,.25);
+
+}
+
+.history-card:hover{
+
+    transform:translateY(-3px);
+
+    background:
+    rgba(255,255,255,.08);
+
+}
+
+.history-name{
+
+    font-size:19px;
+
+    font-weight:700;
+
+    color:#22d3ee;
+
+}
+
+.history-username{
+
+    font-size:14px;
+
+    color:#cbdcf4;
+
+    margin-top:5px;
+
+}
+
+.history-time{
+
+    margin-top:12px;
+
+    font-size:13px;
+
+    color:#97b4d5;
+
+}
+
+/* ================= Toast ================= */
+
+.toast{
+
+    position:fixed;
+
+    left:50%;
+
+    bottom:-100px;
+
+    transform:translateX(-50%);
+
+    background:
+    linear-gradient(
+    90deg,
+    #22d3ee,
+    #14d4c8);
+
+    color:#02263c;
+
+    padding:14px 30px;
+
+    border-radius:35px;
+
+    font-weight:700;
+
+    font-size:15px;
+
+    box-shadow:
+    0 12px 30px rgba(34,211,238,.35);
+
+    transition:.45s;
+
+    z-index:9999;
+
+}
+
+.toast.show{
+
+    bottom:35px;
+
+}
+
+/* ================= Delete Modal ================= */
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.65);
+
+    z-index:10000;
+
+}
+
+.modal-content{
+
+    width:90%;
+
+    max-width:360px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    text-align:center;
+
+}
+
+.modal-content h2{
+
+    color:#22d3ee;
+
+    margin-bottom:14px;
+
+}
+
+.modal-content p{
+
+    color:#d6e7ff;
+
+    line-height:1.6;
+
+    font-size:15px;
+
+}
+
+.modal-buttons{
+
+    margin-top:24px;
+
+    display:flex;
+
+    gap:14px;
+
+}
+
+.modal-buttons button{
+
+    flex:1;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:12px;
+
+    border-radius:14px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#cancelDelete{
+
+    background:#22d3ee;
+
+    color:#02263c;
+
+}
+
+#confirmDelete{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+#cancelDelete:hover,
+#confirmDelete:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:900px){
+
+.container{
+
+padding:25px;
+
+}
+
+.logo{
+
+font-size:32px;
+
+}
+
+.header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.header-buttons{
+
+width:100%;
+
+justify-content:flex-end;
+
+}
+
+.welcome-card{
+
+padding:30px;
+
+}
+
+#typingText{
+
+font-size:34px;
+
+line-height:50px;
+
+}
+
+.refill-btn{
+
+height:75px;
+
+font-size:24px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.header{
+
+align-items:center;
+
+}
+
+.header-buttons{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.logo{
+
+font-size:28px;
+
+}
+
+#typingText{
+
+font-size:28px;
+
+line-height:42px;
+
+}
+
+.logout-btn,
+
+.delete-btn{
+
+width:100%;
+
+}
+
+}

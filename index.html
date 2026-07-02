@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AquaQueue</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Poppins,sans-serif
+        }
+        body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+    160deg,
+    #020617,
+    #03152f,
+    #062b56,
+    #083b73);
+
+    padding:20px;
+
+}
+        .container{
+
+width:100%;
+
+max-width:430px;
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:35px 20px;
+
+}
+.logo-circle{
+        width:130px;
+        height:130px;
+        border-radius:50%;
+        background:radial-gradient(circle,#0d5c79,#07324c);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        box-shadow:0 0 35px rgba(34,211,238,.2),inset 0 0 25px rgba(255,255,255,.05)
+    }
+    .logo-circle img{
+        width:178px
+    }
+    h1{
+        margin-top:28px;
+        font-size:48px;
+        color:#dff8ff
+    }
+    p{
+        margin-top:8px;
+        color:#9fb3c8
+    }
+    .buttons{
+
+width:100%;
+
+margin-top:55px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+    .btn{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        height:60px;
+        border-radius:15px;
+        text-decoration:none;
+        font-size:22px;
+        font-weight:600;
+        transition:.3s
+    }
+    .login{
+        background:linear-gradient(90deg,#22d3ee,#14d4c8);
+        color:#02263c;
+        box-shadow:0 12px 25px rgba(34,211,238,.25)
+    }
+    .signup{
+        margin-top:18px;
+        background:rgba(255,255,255,.05);
+        border:1px solid rgba(255,255,255,.08);
+        color:#e8f3ff
+    }
+    
+    .btn:hover{
+        transform:translateY(-3px)
+    }
+    .footer{
+
+margin-top:45px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+font-size:13px;
+
+text-align:center;
+
+}
+    .footer a{
+        text-decoration:none;
+        color:inherit
+    }
+    .footer a:hover{
+        color:#22d3ee
+    }
+    /* ===========================
+   Tablets
+=========================== */
+
+@media(max-width:768px){
+
+.container{
+
+padding:30px 18px;
+
+}
+
+h1{
+
+font-size:42px;
+
+}
+
+.logo-circle{
+
+width:120px;
+
+height:120px;
+
+}
+
+.btn{
+
+height:56px;
+
+font-size:20px;
+
+}
+
+}
+
+/* ===========================
+   Phones
+=========================== */
+
+@media(max-width:480px){
+
+.container{
+
+padding:25px 15px;
+
+}
+
+.logo-circle{
+
+width:105px;
+
+height:105px;
+
+}
+
+.logo-circle img{
+
+max-width:140px;
+
+}
+
+h1{
+
+font-size:34px;
+
+text-align:center;
+
+}
+
+p{
+
+font-size:14px;
+
+text-align:center;
+
+}
+
+.btn{
+
+height:54px;
+
+font-size:18px;
+
+}
+
+.footer{
+
+font-size:12px;
+
+gap:8px;
+
+}
+
+}
+
+/* ===========================
+   Small Phones
+=========================== */
+
+@media(max-width:360px){
+
+.container{
+
+padding:20px 12px;
+
+}
+
+.logo-circle{
+
+width:90px;
+
+height:90px;
+
+}
+
+.logo-circle img{
+
+max-width:120px;
+
+}
+
+h1{
+
+font-size:30px;
+
+}
+
+.btn{
+
+height:50px;
+
+font-size:17px;
+
+}
+
+.footer{
+
+font-size:11px;
+
+}
+
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-circle">
+            <img src="logo-removebg-preview.png" alt="Logo">
+        </div>
+        <h1>AquaQueue</h1>
+        <p>Hydration efficiency, simplified.</p>
+        <div class="buttons">
+            <a href="login.html" class="btn login">Login</a>
+            <a href="signup.html" class="btn signup">Sign Up</a>
+        </div>
+        <div class="footer">
+            <a href="#">Support</a>
+            <span>•</span>
+            <a href="#">Privacy</a>
+            <span>•</span>
+            <a href="#">Terms</a>
+        </div>
+    </div>
+</body>
+</html>
